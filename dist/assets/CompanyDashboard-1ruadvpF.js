@@ -1,0 +1,1 @@
+import{j as e}from"./index-BzRWT9ia.js";function a(){return e.jsxs("div",{className:"p-6 space-y-4",children:[e.jsx("h2",{className:"text-2xl font-bold text-slate-800",children:"Company Owner Dashboard"}),e.jsx("p",{className:"text-slate-600",children:"Review your company profile metrics and recruiter staff registrations."})]})}export{a as default};

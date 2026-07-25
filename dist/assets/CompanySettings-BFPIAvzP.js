@@ -1,0 +1,1 @@
+import{j as t}from"./index-BzRWT9ia.js";function s(){return t.jsxs("div",{className:"p-6 space-y-4",children:[t.jsx("h2",{className:"text-2xl font-bold text-slate-800",children:"Company Owner Settings"}),t.jsx("p",{className:"text-slate-600",children:"Update company profiles, configure notifications, and handle authorizations."})]})}export{s as default};

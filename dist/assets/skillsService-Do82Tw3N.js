@@ -1,0 +1,1 @@
+import{o as e,w as t}from"./index-BzRWT9ia.js";const r={getSkillsList:async()=>(await e.get(t.PROFILE.SKILLS)).data,addSkill:async s=>(await e.post(t.PROFILE.SKILLS,{skill_ids:[s]})).data,deleteSkill:async s=>(await e.delete(`${t.PROFILE.SKILLS}/${s}`)).data};export{r as s};
