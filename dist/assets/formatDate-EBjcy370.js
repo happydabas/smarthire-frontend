@@ -1,1 +1,0 @@
-const a=(t,n={})=>{if(!t)return"";const e=new Date(t);if(isNaN(e.getTime()))return"";const r={year:"numeric",month:"short",day:"numeric"};return new Intl.DateTimeFormat("en-US",{...r,...n}).format(e)};export{a as f};
